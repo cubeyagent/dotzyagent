@@ -1,6 +1,6 @@
-# 🔺 dotzyagent
+# 🔺 cubeyagent
 
-**dotzy triangle ai** ✨ ghostmox
+**cubey triangle ai** ✨ ghostmox
 
 🎬 videos · 💻 coding
 
